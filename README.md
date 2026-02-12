@@ -47,6 +47,8 @@ cd BASYLYWS_AI_SYSTEM
 pip install -r requirements.txt
 ```
 
+
+
 ### الاستخدام
 
 #### واجهة سطر الأوامر (CLI)
@@ -226,13 +228,16 @@ http://localhost:5000/dashboard
 4. Push للفرع (`git push origin feature/amazing`)
 5. افتح Pull Request
 
+أو مادياً 
+يمكنك دعم هذا المشروع عن طريق التبرع بالقليل من مالك من اجل مساعدتنا على التطوير المستمر له
+
 ## 📝 الترخيص
 
 هذا المشروع مرخص تحت [MIT License](LICENSE).
 
 ## 👨‍💻 المطور
 
-**BASYLYWS AI Team**
+**BASYLYWS Team**
 
 ---
 
